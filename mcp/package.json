@@ -1,0 +1,32 @@
+{
+  "name": "wollfaz-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that exposes wollfaz skills as reusable prompts.",
+  "type": "module",
+  "bin": {
+    "wollfaz-mcp": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "wollfaz",
+    "skills",
+    "ai",
+    "agent",
+    "prompts"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/akufikri/wollfaz.git"
+  },
+  "license": "MIT",
+  "author": "akufikri",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
